@@ -23,15 +23,6 @@
 
 ---
 
-### GitHub Stats
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=GunSweat&show_icons=true&theme=github_dark&hide_border=true&count_private=true">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs?username=GunSweat&layout=compact&theme=github_dark&hide_border=true&langs_count=8">
-</p>
-
 ---
 
-<p align="center">
-  <i>Currently building things that haven't been built yet.</i>
-</p>
+
