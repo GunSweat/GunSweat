@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/inside-dark.svg">
-    <img src="assets/inside-light.svg" width="640" alt="GunSweat">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/soft-dark.svg">
+    <img src="assets/soft-light.svg" width="640" alt="GunSweat">
   </picture>
 </h1>
 
