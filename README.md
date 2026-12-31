@@ -39,8 +39,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/pmb-live-dark.svg">
-    <img src="assets/pmb-live-light.svg" width="116" align="left" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pmb-net-dark.svg">
+    <img src="assets/pmb-net-light.svg" width="116" align="left" alt="">
   </picture>
   <a href="https://github.com/GunSweat/PMB-PcMobileBridge"><b>PMB</b></a><br>
   The connection library under both apps. No buttons, just the hard part.<br>
@@ -50,8 +50,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/gate-live-dark.svg">
-    <img src="assets/gate-live-light.svg" width="116" align="left" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/gate-peak-dark.svg">
+    <img src="assets/gate-peak-light.svg" width="116" align="left" alt="">
   </picture>
   <a href="https://github.com/GunSweat/EasyMic"><b>EasyMic</b></a><br>
   A virtual mic for Linux that cleans up the real one, so nobody hears your fan.<br>
