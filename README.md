@@ -50,8 +50,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/gate-six-dark.svg">
-    <img src="assets/gate-six-light.svg" width="116" align="left" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/gate-flow-dark.svg">
+    <img src="assets/gate-flow-light.svg" width="116" align="left" alt="">
   </picture>
   <a href="https://github.com/GunSweat/EasyMic"><b>EasyMic</b></a><br>
   A virtual mic for Linux that cleans up the real one, so nobody hears your fan.<br>
