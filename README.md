@@ -1,6 +1,13 @@
-<h1 align="center">GunSweat</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" width="100%" alt="GunSweat">
+  </picture>
+</h1>
+
 <p align="center">
-  Developer. I build desktop and Android apps, audio tools, Minecraft mods and games.
+  I make phones and PCs talk to each other.<br>
+  Also audio tools, Minecraft mods and games.
 </p>
 
 <p align="center">
@@ -18,26 +25,50 @@
   <img src="https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white" alt="Linux">
 </p>
 
-## Projects
+---
 
-### PC and phone
+<p>
+  <img src="assets/screen.svg" width="84" align="left" alt="">
+  <a href="https://github.com/GunSweat/MobileScreen"><b>MobileScreen</b></a><br>
+  Your PC screen on your phone, or your phone screen on your PC.<br>
+  <sub>Rust, Kotlin · Wi-Fi, USB · Linux, Windows · <a href="https://github.com/GunSweat/MobileScreen/releases/latest">Download</a></sub>
+  <br clear="all">
+</p>
 
-| Project | What it does | Built with | |
-|---|---|---|---|
-| [**MobileScreen**](https://github.com/GunSweat/MobileScreen) | Shows your PC screen on your Android phone, or your phone screen on your PC | Rust, Kotlin | [Download](https://github.com/GunSweat/MobileScreen/releases/latest) |
-| [**MobileMic**](https://github.com/GunSweat/MobileMic) | Turns your Android phone into a PC microphone over Bluetooth, Wi-Fi or USB | Rust, Kotlin | [Download](https://github.com/GunSweat/MobileMic/releases/latest) |
-| [**PMB**](https://github.com/GunSweat/PMB-PcMobileBridge) | The PC-to-phone connection library behind both apps | Rust, Kotlin | [Protocol](https://github.com/GunSweat/PMB-PcMobileBridge/blob/main/docs/protocol.md) |
+<p>
+  <img src="assets/mic.svg" width="84" align="left" alt="">
+  <a href="https://github.com/GunSweat/MobileMic"><b>MobileMic</b></a><br>
+  No microphone on the PC? There is one in your phone.<br>
+  <sub>Rust, Kotlin · Bluetooth, Wi-Fi, USB · Linux, Windows · <a href="https://github.com/GunSweat/MobileMic/releases/latest">Download</a></sub>
+  <br clear="all">
+</p>
 
-Both apps run on Linux and Windows.
+<p>
+  <img src="assets/bridge.svg" width="84" align="left" alt="">
+  <a href="https://github.com/GunSweat/PMB-PcMobileBridge"><b>PMB</b></a><br>
+  The connection library under both apps. No buttons, just the hard part.<br>
+  <sub>Rust, Kotlin · <a href="https://github.com/GunSweat/PMB-PcMobileBridge/blob/main/docs/protocol.md">Read the protocol</a></sub>
+  <br clear="all">
+</p>
 
-### Audio
+<p>
+  <img src="assets/gate.svg" width="84" align="left" alt="">
+  <a href="https://github.com/GunSweat/EasyMic"><b>EasyMic</b></a><br>
+  A virtual mic for Linux that cleans up the real one, so nobody hears your fan.<br>
+  <sub>C# · Noise gate, denoise, pitch shift, limiter · Terminal UI · <a href="https://github.com/GunSweat/EasyMic/releases/latest">Download</a></sub>
+  <br clear="all">
+</p>
 
-| Project | What it does | Built with | |
-|---|---|---|---|
-| [**EasyMic**](https://github.com/GunSweat/EasyMic) | Virtual microphone for Linux with noise gate, denoise, pitch shift and a terminal UI | C# | [Download](https://github.com/GunSweat/EasyMic/releases/latest) |
+<p>
+  <img src="assets/horizon.svg" width="84" align="left" alt="">
+  <a href="https://github.com/GunSweat/FakeHorizon"><b>FakeHorizon</b></a><br>
+  Horizon-only Minecraft servers ask your client a question. This Fabric mod knows the answer.<br>
+  <sub>Java · Minecraft 26.x only · <a href="https://github.com/GunSweat/FakeHorizon/releases/latest">Download</a></sub>
+  <br clear="all">
+</p>
 
-### Minecraft
+---
 
-| Project | What it does | Built with | |
-|---|---|---|---|
-| [**FakeHorizon**](https://github.com/GunSweat/FakeHorizon) | Fabric mod that lets a normal Minecraft 26.x client join Horizon-only servers | Java | [Download](https://github.com/GunSweat/FakeHorizon/releases/latest) |
+<p align="center">
+  <i>Currently building things that haven't been built yet.</i>
+</p>
