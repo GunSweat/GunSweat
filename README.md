@@ -6,11 +6,11 @@
 </h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Rust-B7410E?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lang-rust-dark.svg"><img src="assets/lang-rust-light.svg" alt="Rust"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lang-kotlin-dark.svg"><img src="assets/lang-kotlin-light.svg" alt="Kotlin"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lang-java-dark.svg"><img src="assets/lang-java-light.svg" alt="Java"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lang-csharp-dark.svg"><img src="assets/lang-csharp-light.svg" alt="C#"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lang-cpp-dark.svg"><img src="assets/lang-cpp-light.svg" alt="C++"></picture>
 </p>
 
 ---
