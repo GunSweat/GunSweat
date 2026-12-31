@@ -28,8 +28,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/mic-dark.svg">
-    <img src="assets/mic-light.svg" width="116" align="left" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mic-talk-dark.svg">
+    <img src="assets/mic-talk-light.svg" width="116" align="left" alt="">
   </picture>
   <a href="https://github.com/GunSweat/MobileMic"><b>MobileMic</b></a><br>
   No microphone on the PC? There is one in your phone.<br>
