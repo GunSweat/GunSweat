@@ -1,9 +1,13 @@
-<h1 align="center">
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/soft-dark.svg">
-    <img src="assets/soft-light.svg" width="100%" alt="GunSweat">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/build/title-dark.svg">
+    <img src="assets/build/title-light.svg" width="100%" alt="GunSweat">
   </picture>
-</h1>
+</p>
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/build/line-title-dark.svg"><img src="assets/build/line-title-light.svg" width="100%" alt=""></picture>
+</p>
 
 <p align="center">
   <a href="https://www.rust-lang.org" title="Go to the Rust homepage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/build/lang-rust-dark.svg"><img src="assets/build/lang-rust-light.svg" alt="Rust"></picture></a>
