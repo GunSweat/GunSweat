@@ -17,8 +17,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/screen-dark.svg">
-    <img src="assets/screen-light.svg" width="116" align="left" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/screen-cast-dark.svg">
+    <img src="assets/screen-cast-light.svg" width="116" align="left" alt="">
   </picture>
   <a href="https://github.com/GunSweat/MobileScreen"><b>MobileScreen</b></a><br>
   Your PC screen on your phone, or your phone screen on your PC.<br>
