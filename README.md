@@ -44,7 +44,3 @@
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/line-end-dark.svg"><img src="assets/live/line-end-light.svg" width="100%" alt=""></picture>
 </p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark) and (max-width: 500px)" srcset="assets/live/tagline-s-dark.svg"><source media="(prefers-color-scheme: dark) and (max-width: 1100px)" srcset="assets/live/tagline-m-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/live/tagline-l-dark.svg"><source media="(max-width: 500px)" srcset="assets/live/tagline-s-light.svg"><source media="(max-width: 1100px)" srcset="assets/live/tagline-m-light.svg"><img src="assets/live/tagline-l-light.svg" width="100%" alt="Currently building things that haven&#x27;t been built yet."></picture>
-</p>
