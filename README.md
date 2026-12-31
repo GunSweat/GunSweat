@@ -17,8 +17,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/screen-dark.svg">
-    <img src="assets/screen-light.svg" width="116" align="left" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/screen-hd-dark.svg">
+    <img src="assets/screen-hd-light.svg" width="116" align="left" alt="">
   </picture>
   <a href="https://github.com/GunSweat/MobileScreen"><b>MobileScreen</b></a><br>
   Your PC screen on your phone, or your phone screen on your PC.<br>
@@ -28,8 +28,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/mic-dark.svg">
-    <img src="assets/mic-light.svg" width="116" align="left" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mic-hd-dark.svg">
+    <img src="assets/mic-hd-light.svg" width="116" align="left" alt="">
   </picture>
   <a href="https://github.com/GunSweat/MobileMic"><b>MobileMic</b></a><br>
   No microphone on the PC? There is one in your phone.<br>
@@ -39,8 +39,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/pmb-dark.svg">
-    <img src="assets/pmb-light.svg" width="116" align="left" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pmb-hd-dark.svg">
+    <img src="assets/pmb-hd-light.svg" width="116" align="left" alt="">
   </picture>
   <a href="https://github.com/GunSweat/PMB-PcMobileBridge"><b>PMB</b></a><br>
   The connection library under both apps. No buttons, just the hard part.<br>
@@ -50,8 +50,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/gate-dark.svg">
-    <img src="assets/gate-light.svg" width="116" align="left" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/gate-hd-dark.svg">
+    <img src="assets/gate-hd-light.svg" width="116" align="left" alt="">
   </picture>
   <a href="https://github.com/GunSweat/EasyMic"><b>EasyMic</b></a><br>
   A virtual mic for Linux that cleans up the real one, so nobody hears your fan.<br>
@@ -61,8 +61,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/horizon-dark.svg">
-    <img src="assets/horizon-light.svg" width="116" align="left" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/horizon-hd-dark.svg">
+    <img src="assets/horizon-hd-light.svg" width="116" align="left" alt="">
   </picture>
   <a href="https://github.com/GunSweat/FakeHorizon"><b>FakeHorizon</b></a><br>
   Horizon-only Minecraft servers ask your client a question. This Fabric mod knows the answer.<br>
