@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg">
-    <img src="assets/name-light.svg" width="640" alt="GunSweat">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.svg">
+    <img src="assets/title-light.svg" width="640" alt="GunSweat">
   </picture>
 </h1>
 
@@ -16,7 +16,10 @@
 ---
 
 <p>
-  <img src="assets/screen.svg" width="84" align="left" alt="">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/screen-dark.svg">
+    <img src="assets/screen-light.svg" width="84" align="left" alt="">
+  </picture>
   <a href="https://github.com/GunSweat/MobileScreen"><b>MobileScreen</b></a><br>
   Your PC screen on your phone, or your phone screen on your PC.<br>
   <sub>Rust, Kotlin · Wi-Fi, USB · Linux, Windows · <a href="https://github.com/GunSweat/MobileScreen/releases/latest">Download</a></sub>
@@ -24,7 +27,10 @@
 </p>
 
 <p>
-  <img src="assets/mic.svg" width="84" align="left" alt="">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mic-dark.svg">
+    <img src="assets/mic-light.svg" width="84" align="left" alt="">
+  </picture>
   <a href="https://github.com/GunSweat/MobileMic"><b>MobileMic</b></a><br>
   No microphone on the PC? There is one in your phone.<br>
   <sub>Rust, Kotlin · Bluetooth, Wi-Fi, USB · Linux, Windows · <a href="https://github.com/GunSweat/MobileMic/releases/latest">Download</a></sub>
@@ -32,7 +38,10 @@
 </p>
 
 <p>
-  <img src="assets/bridge.svg" width="84" align="left" alt="">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/bridge-dark.svg">
+    <img src="assets/bridge-light.svg" width="84" align="left" alt="">
+  </picture>
   <a href="https://github.com/GunSweat/PMB-PcMobileBridge"><b>PMB</b></a><br>
   The connection library under both apps. No buttons, just the hard part.<br>
   <sub>Rust, Kotlin · <a href="https://github.com/GunSweat/PMB-PcMobileBridge/blob/main/docs/protocol.md">Read the protocol</a></sub>
@@ -40,7 +49,10 @@
 </p>
 
 <p>
-  <img src="assets/gate.svg" width="84" align="left" alt="">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/gate-dark.svg">
+    <img src="assets/gate-light.svg" width="84" align="left" alt="">
+  </picture>
   <a href="https://github.com/GunSweat/EasyMic"><b>EasyMic</b></a><br>
   A virtual mic for Linux that cleans up the real one, so nobody hears your fan.<br>
   <sub>C# · Noise gate, denoise, pitch shift, limiter · Terminal UI · <a href="https://github.com/GunSweat/EasyMic/releases/latest">Download</a></sub>
@@ -48,7 +60,10 @@
 </p>
 
 <p>
-  <img src="assets/horizon.svg" width="84" align="left" alt="">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/horizon-dark.svg">
+    <img src="assets/horizon-light.svg" width="84" align="left" alt="">
+  </picture>
   <a href="https://github.com/GunSweat/FakeHorizon"><b>FakeHorizon</b></a><br>
   Horizon-only Minecraft servers ask your client a question. This Fabric mod knows the answer.<br>
   <sub>Java · Minecraft 26.x only · <a href="https://github.com/GunSweat/FakeHorizon/releases/latest">Download</a></sub>

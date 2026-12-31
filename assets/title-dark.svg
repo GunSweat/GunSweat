@@ -91,6 +91,6 @@
 <rect x="108" y="30" width="635" height="115" fill="#21262d"/>
 <g mask="url(#lit)">
 <rect x="108" y="30" width="635" height="115" fill="#f0f6fc"/>
-<g class="hot"><rect x="108" y="30" width="635" height="115" fill="#3fb950"/><rect x="108" y="30" width="635" height="51" fill="#e3b341"/><rect x="108" y="30" width="635" height="25" fill="#f85149"/></g>
+<g class="hot"><rect x="108" y="30" width="635" height="115" fill="#5a8fb0"/><rect x="108" y="30" width="635" height="51" fill="#a3c4e0"/><rect x="108" y="30" width="635" height="25" fill="#ffffff"/></g>
 </g></g>
 </svg>
