@@ -6,11 +6,11 @@
 </h1>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lang-rust-dark.svg"><img src="assets/lang-rust-light.svg" alt="Rust"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lang-lua-dark.svg"><img src="assets/lang-lua-light.svg" alt="Lua"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lang-java-dark.svg"><img src="assets/lang-java-light.svg" alt="Java"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lang-csharp-dark.svg"><img src="assets/lang-csharp-light.svg" alt="C#"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lang-cpp-dark.svg"><img src="assets/lang-cpp-light.svg" alt="C++"></picture>
+  <a href="https://www.rust-lang.org" title="Go to the Rust homepage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lang-rust-dark.svg"><img src="assets/lang-rust-light.svg" alt="Rust"></picture></a>
+  <a href="https://www.lua.org" title="Go to the Lua homepage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lang-lua-dark.svg"><img src="assets/lang-lua-light.svg" alt="Lua"></picture></a>
+  <a href="https://dev.java" title="Go to the Java homepage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lang-java-dark.svg"><img src="assets/lang-java-light.svg" alt="Java"></picture></a>
+  <a href="https://dotnet.microsoft.com/languages/csharp" title="Go to the C# homepage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lang-csharp-dark.svg"><img src="assets/lang-csharp-light.svg" alt="C#"></picture></a>
+  <a href="https://isocpp.org" title="Go to the C++ homepage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lang-cpp-dark.svg"><img src="assets/lang-cpp-light.svg" alt="C++"></picture></a>
 </p>
 
 ---
