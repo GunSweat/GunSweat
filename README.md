@@ -39,8 +39,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/bridge-dark.svg">
-    <img src="assets/bridge-light.svg" width="84" align="left" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pmb-dark.svg">
+    <img src="assets/pmb-light.svg" width="84" align="left" alt="">
   </picture>
   <a href="https://github.com/GunSweat/PMB-PcMobileBridge"><b>PMB</b></a><br>
   The connection library under both apps. No buttons, just the hard part.<br>
