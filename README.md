@@ -17,8 +17,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/screen-touch-dark.svg">
-    <img src="assets/screen-touch-light.svg" width="116" align="left" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/screen-glide-dark.svg">
+    <img src="assets/screen-glide-light.svg" width="116" align="left" alt="">
   </picture>
   <a href="https://github.com/GunSweat/MobileScreen"><b>MobileScreen</b></a><br>
   Your PC screen on your phone, or your phone screen on your PC.<br>
@@ -28,8 +28,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/mic-talk-dark.svg">
-    <img src="assets/mic-talk-light.svg" width="116" align="left" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mic-glide-dark.svg">
+    <img src="assets/mic-glide-light.svg" width="116" align="left" alt="">
   </picture>
   <a href="https://github.com/GunSweat/MobileMic"><b>MobileMic</b></a><br>
   No microphone on the PC? There is one in your phone.<br>
@@ -39,8 +39,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/pmb-net-dark.svg">
-    <img src="assets/pmb-net-light.svg" width="116" align="left" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pmb-glide-dark.svg">
+    <img src="assets/pmb-glide-light.svg" width="116" align="left" alt="">
   </picture>
   <a href="https://github.com/GunSweat/PMB-PcMobileBridge"><b>PMB</b></a><br>
   The connection library under both apps. No buttons, just the hard part.<br>
@@ -61,8 +61,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/horizon-dark.svg">
-    <img src="assets/horizon-light.svg" width="116" align="left" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/horizon-glide-dark.svg">
+    <img src="assets/horizon-glide-light.svg" width="116" align="left" alt="">
   </picture>
   <a href="https://github.com/GunSweat/FakeHorizon"><b>FakeHorizon</b></a><br>
   Horizon-only Minecraft servers ask your client a question. This Fabric mod knows the answer.<br>
